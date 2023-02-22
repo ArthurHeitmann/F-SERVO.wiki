@@ -1,0 +1,5 @@
+* [Getting Started](./Getting-Started)
+* [Quest Scripts](./Quest-Scripts)
+* [Music/Sound Modding](./Music-Modding)
+* [Localization (MCD, TMD, SMD)](./Localization-(MCD,-TMD,-SMD))
+* [Save Editing](./Save-Editing)
