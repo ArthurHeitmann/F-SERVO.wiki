@@ -6,7 +6,7 @@ Music & voice line modding changes several files. But you don't have to worry ab
 - bgm\\BGM.bnk: For music mods only. Controls music playback & looping
 - audioModsMetadata.json: Created by F-SERVO. Information about what audio mods are installed.
 
-- End users need [Music Mod Manager](https://www.nexusmods.com/nierautomata/mods/369) to install mods.
+End users need [Music Mod Manager](https://www.nexusmods.com/nierautomata/mods/369) to install mods.
 
 # Short overview of modding steps
 
@@ -27,6 +27,8 @@ Music & voice line modding changes several files. But you don't have to worry ab
 - If this is the first time opening the file, you'll have to select where you want to extract the audio files.
 - If you're starting a new mod and have previously made any changes, right click on the .wai and press "Revert all changes".
 - If you want to edit some existing mod, click "Install Packaged Mod" instead and select the zip.
+
+![image](https://user-images.githubusercontent.com/37270165/222830260-943c93e1-d495-4650-9ed0-1c5c2662db5b.png)
 
 ## Replacing .wem files
 
@@ -55,7 +57,7 @@ Wwise playlists are compositions of one or more audio files and are made of mult
 
 In the simplest case, there are 2 segments and 1 audio file. One start segment plays once and another segments that keeps looping.
 
-The green/red markers at the start/end are entry/exit cues. A segment start playing at the start marker. When it hits the end marker the next segment is played. If after the end marker still is audio it will continue playing. So generally try to make sure that after the exit marker there is no more audio.
+The green/red markers at the start/end are entry/exit cues. A segment starts playing at the start marker. When it hits the end marker the next segment is played. If after the end marker still is audio it will continue playing. So generally try to make sure that after the exit marker there is no more audio.
 
 ![image](https://user-images.githubusercontent.com/37270165/222828863-a6e9be1e-5367-4af6-818d-17ff07d1bd11.png)
 
@@ -82,7 +84,7 @@ What you can edit (a clip is a section of an audio file with a start and end poi
 
 You can do these either by right clicking on a clip or with some shortcuts. To set the start/end point of a clip, drag the left/right edge. To move a clip, select it and drag it.
 
-![TODO right click menu]
+![image](https://user-images.githubusercontent.com/37270165/222830109-4cbc1ecc-da2a-41c3-a1c9-f5d00f9ea8a1.png)
 
 To accurately set the start position of a clip in the second (looping) segment, select the clip from the first segment and the one you want to trim, right click and "Trim start to other selection".
 
