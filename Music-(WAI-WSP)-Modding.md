@@ -1,3 +1,12 @@
+- [Short overview of modding steps](#short-overview-of-modding-steps)
+- [Detailed instructions](#detailed-instructions)
+  - [Starting](#starting)
+  - [Replacing .wem files](#replacing-wem-files)
+  - [Editing BNK playlists](#editing-bnk-playlists)
+    - [What are playlists?](#what-are-playlists)
+    - [Playing a playlist or segment](#playing-a-playlist-or-segment)
+    - [Editing](#editing)
+
 First make sure you hav Wwise 2014 installed and F-SERVO configured [as described here](./Getting-Started#wwise-cli-path).
 
 Music & voice line modding changes several files. But you don't have to worry about it, since F-SERVO does it for you. All files are in [Nier Automata]\data\sound  
