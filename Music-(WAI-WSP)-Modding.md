@@ -43,19 +43,21 @@ Music & voice line modding changes several files. But you don't have to worry ab
 - [Test whether it works in game]
 - Once you're done with your mod, you have to package it, so that it can be easily installed be others. To do so, right click on the WwiseStreamInfo.wai, click "Package Mod", give it a name and save it. People can then install using the [Music Mod Manager](https://www.nexusmods.com/nierautomata/mods/369).
 
+![image](https://user-images.githubusercontent.com/37270165/222829431-4c1f1123-f6a5-48bc-b211-07cd5126658b.png)
+
 ## Editing BNK playlists
 
 ### What are playlists?
 
 Wwise playlists are compositions of one or more audio files and are made of multiple segments. Segments can be played once, looped or randomized.
 
-![TODO simple playlist]  
+![image](https://user-images.githubusercontent.com/37270165/222828653-e3f0c72d-5c21-4c4a-8587-707486c69f02.png)
 
 In the simplest case, there are 2 segments and 1 audio file. One start segment plays once and another segments that keeps looping.
 
 The green/red markers at the start/end are entry/exit cues. A segment start playing at the start marker. When it hits the end marker the next segment is played. If after the end marker still is audio it will continue playing. So generally try to make sure that after the exit marker there is no more audio.
 
-![TODO complex playlist]
+![image](https://user-images.githubusercontent.com/37270165/222828863-a6e9be1e-5367-4af6-818d-17ff07d1bd11.png)
 
 In more complex playlists you might have multiple audiofiles layered on top of each other. For example when the vocals and instruments are in separate audio files or there are multiple variations of a song and it fades between them. The blue lines indicate volume fade in/out.
 
