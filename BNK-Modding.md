@@ -1,4 +1,4 @@
-Many of the steps from [WSP/WAI modding](./Music-\(WAI-WSP\)-Modding) are the same for BNK files. The main differences are:
+Many of the steps from [WSP/WAI modding](./WAI-WSP-Modding) are the same for BNK files. The main differences are:
 
 - BNK files are usually inside .dat files.
 	- Therefore you don't have to package the mods. Only the .dat files are needed.
