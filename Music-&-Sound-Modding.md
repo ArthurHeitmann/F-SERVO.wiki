@@ -6,6 +6,6 @@ Inside of these files are .wem audio files. F-SERVO can play .wem files or conve
 
 To replace .wem files you will first have to install Wwise 2014 and set the path to it in the settings, [as described here](./Getting-Started#wwise-cli-path). The process for replacing the .wem files is different between BNK and WSP files. BNK files are relatively simple container files. WSP files however are managed by a single WwiseStreamInfo.wai file.
 
-# **[WSP/WAI Music & Voice Line Modding](./Music-\(WAI-WSP\)-Modding)**
+# **[WSP/WAI Music & Voice Line Modding](./WAI-WSP-Modding)**
 
-# **[BNK Sound Effect Modding](./Sound-Effect-\(BNK\)-Modding)**
+# **[BNK Sound Effect Modding](./BNK-Modding)**
