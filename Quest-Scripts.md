@@ -2,6 +2,8 @@
 
 # 1. When are which files active?
 
+## DAT file categories
+
 All script files are inside .dat files. There's only a small number of .dat files active at a time. There are 4 categories that control what files are active:
 
 - `corehap.dat`  
@@ -24,13 +26,22 @@ All of the files are in data002/012.cpk and data100.cpk for DLCs. You find the (
 
 So, for example if you want to add some NPC or enemies to the factory, you have to edit `st1/r120.dat`.
 
-- dat
-- pak
-- xml
-- groups & conditions/tokens
-- file locations
+## Inside DAT and PAK files
 
-2. How are files executed?
+Inside .dat files scripts are further bundled into .pak files. Inside .pak files are then .xml files (also called HAP, Hierarchical Action Program) which will be the main files you look at and edit.
+
+Example hierarchy inside a .dat file:  
+<img width="260" alt="image" src="https://user-images.githubusercontent.com/37270165/224145815-74c92232-b868-4c3a-b1e8-550cab72ca9e.png">
+
+The 0.xml defines the hierachy of groups you can see above. Groups can contain child groups, .xml files or child .pak files. Groups serve 2 purposes: Organizing files and enabling/disabling parts of the hierarchy.
+
+Examples of groups:  
+| **Group only active after quest q720 is completed**                                                             | **Top most group that is disabled during hacking (inverted with the `0x20 attribute)`. This is the root group in most cases.**                        |
+|:----------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/37270165/224147452-3470e2db-4966-48a7-9a4e-856c7fb67643.png) | ![image](https://user-images.githubusercontent.com/37270165/224147568-d7647a68-4d3a-404a-b51f-c94026c39d41.png) |
+
+# 2. How are files executed?
+TODO:  
 - actions
 - enabled, disabled, blocking
 - execution order
@@ -40,14 +51,16 @@ So, for example if you want to add some NPC or enemies to the factory, you have 
 - areas
 - entities
 
-3. Editing files
+# 3. Editing files
+TODO:  
 - condition types
 - blender sync
 - cutscene
 - scene state
 - hash
 
-4. ruby scripts
+# 4. ruby scripts
+TODO:  
 - ScriptActions
 - variables
 - triggers
