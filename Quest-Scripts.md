@@ -33,7 +33,7 @@ Inside .dat files scripts are further bundled into .pak files. Inside .pak files
 Example hierarchy inside a .dat file:  
 <img width="260" alt="image" src="https://user-images.githubusercontent.com/37270165/224145815-74c92232-b868-4c3a-b1e8-550cab72ca9e.png">
 
-The 0.xml defines the hierachy of groups you can see above. Groups can contain child groups, .xml files or child .pak files. Groups serve 2 purposes: Organizing files and enabling/disabling parts of the hierarchy.
+The 0.xml defines the hierarchy of groups you can see above (You don't have to edit the .xml yourself, that happens in the background). Groups can contain child groups, .xml files or child .pak files. Groups serve 2 purposes: Organizing files and enabling/disabling parts of the hierarchy. For enabling/disabling conditions are used (examples below). Multiple conditions in one group are OR combined, meaning if any one of the conditions is true, the group is active.
 
 Examples of groups:  
 | **Group only active after quest q720 is completed**                                                             | **Top most group that is disabled during hacking (inverted with the `0x20 attribute)`. This is the root group in most cases.**                        |
