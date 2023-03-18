@@ -16,12 +16,16 @@
 
 The game files are inside .cpk files in your `[Nier installation]\data` folder. You have to extract them once, but don't have to repack them. To see what is in all the files, take a look [here](https://github.com/ArthurHeitmann/NierDocs/blob/master/docs/cpkAndDttContents/cpkAndDttContents.md).
 
-You can either use [CriPakTools](https://github.com/wmltogether/CriPakTools/releases) or [Nier CLI](https://github.com/ArthurHeitmann/nier_cli)
-## CriPakTools
-CriPakTools has a GUI, but can only extract one .cpk file at a time. To do so, open `CriPakGUI.exe`, open a cpk with `File > Open CPK` and then `Extract Files`.
+There are several options for unpacking cpk files. You can either use F-SERVO directly or [CriPakTools](https://github.com/wmltogether/CriPakTools/releases) or [Nier CLI](https://github.com/ArthurHeitmann/nier_cli). Short description + instructions:
 
-## Nier CLI
+## F-SERVO
+Built in, no additional downloads needed. Drag & drop a file into F-SERVO and select where you want to extract it.
+
+## [Nier CLI](https://github.com/ArthurHeitmann/nier_cli)
 Nier CLI doesn't have an UI, but requires less steps. To extract cpk files, select all cpk files and drag & drop them onto the `nier_cli.exe`. This will extract them into the same folder. You have to move the new extracted folders to a different folder (important).
+
+## [CriPakTools](https://github.com/wmltogether/CriPakTools/releases)
+CriPakTools has a GUI, but can only extract one .cpk file at a time. To do so, open `CriPakGUI.exe`, open a cpk with `File > Open CPK` and then `Extract Files`.
 
 # Basic Usage & Layout
 
