@@ -25,7 +25,7 @@ If you want to look where entities, trigger boxes and more are positioned in 3D 
 ![image](https://user-images.githubusercontent.com/37270165/227704733-fcdd5c22-af06-4c12-b6e2-af8d417f871b.png)  
 *The NPCs, items, chests and more placed by scripts, visualized and editable in blender*
 
-Nier2Blender2Nier (N2B2N) is an addon for editing Nier 3D models and for interacting with quest scripts. Download the custom_bones branch of N2B2N from [here](https://github.com/WoefulWolf/NieR2Blender2NieR/tree/custom_bones). To download it, click on the green **Code** button and then **Download ZIP** and follow the [installation instructions](https://github.com/WoefulWolf/NieR2Blender2NieR/tree/custom_bones#installation-instructions).
+Nier2Blender2Nier (N2B2N) is an addon for editing Nier 3D models and for interacting with quest scripts. Download the custom_bones branch of N2B2N from [here](https://github.com/WoefulWolf/NieR2Blender2NieR/tree/custom_bones). To download it, click on the green `<> Code` button and then **Download ZIP** and follow the [installation instructions](https://github.com/WoefulWolf/NieR2Blender2NieR/tree/custom_bones#installation-instructions).
 
 In addition you should download and enable the [Pre-imported Asset Library](https://github.com/WoefulWolf/NieR2Blender2NieR/releases/tag/assetLib_v1.0.0), to see actual 3D models of entities, instead of placeholders. Also you should get the [3D model of the entire map](https://github.com/WoefulWolf/NieR2Blender2NieR/releases/tag/worldMap_v1.0.0) to actually know where in the world entities are.
 
