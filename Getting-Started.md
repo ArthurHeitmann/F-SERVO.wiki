@@ -36,7 +36,9 @@ The game files are inside .cpk files in your `[Nier installation]\data` folder. 
 There are several options for unpacking cpk files. You can either use F-SERVO directly or [CriPakTools](https://github.com/wmltogether/CriPakTools/releases) or [Nier CLI](https://github.com/ArthurHeitmann/nier_cli). Short description + instructions:
 
 ## F-SERVO
-Built in, no additional downloads needed. Drag & drop a file into F-SERVO and select where you want to extract it.
+Built in, no additional downloads needed.  
+To extract a single file, drag & drop a file into F-SERVO and select where you want to extract it.  
+To extract multiple files at once, from the sidebar, go to "Tools", press "Select files to extract", select cpk files, (optionally change additional extract options), press "Extract Files".
 
 ## [Nier CLI](https://github.com/ArthurHeitmann/nier_cli)
 Nier CLI doesn't have an UI, but requires less steps. To extract cpk files, select all cpk files and drag & drop them onto the `nier_cli.exe`. This will extract them into the same folder. You have to move the new extracted folders to a different folder (important).
