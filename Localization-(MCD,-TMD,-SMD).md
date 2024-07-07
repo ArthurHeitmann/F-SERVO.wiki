@@ -3,7 +3,7 @@
 
 Many text elements and especially dynamic long text are in TMD files.
 
-Fonts are in data009.cpk\font\font_XX.dat FTB files. To modify a font, open FTB files. See [below](font-generator) for font generation settings.
+Fonts are in data009.cpk\font\font_XX.dat FTB files. To modify a font, open FTB files. See [below](#font-generator) for font generation settings.
 
 Locations:
 - data009.cpk\txtmess\txt_[...].dat\
@@ -13,7 +13,7 @@ Locations:
 
 Remaining static UI text.
 
-Font data is included in each MCD file. If new letters are used that were previously not in the mcds font texture, a new texture has to be generated. And if letters are used, that are not supported by the game (new languages for example), a ttf font file has to be used to add new characters. See [below](font-generator) for font generation settings.
+Font data is included in each MCD file. If new letters are used that were previously not in the mcds font texture, a new texture has to be generated. And if letters are used, that are not supported by the game (new languages for example), a ttf font file has to be used to add new characters. Switch to the "Font overrides" tab and see [below](font-generator) for font generation settings.
 
 Locations:
 - data002.cpk\core\coreui.dat\MessCommon.mcd
@@ -152,3 +152,21 @@ Locations:
 
 ## Font generator
 
+![image](https://github.com/ArthurHeitmann/F-SERVO/assets/37270165/7bb3ffd3-1630-4657-aec8-eef5d1f3135f)
+
+Settings per font:
+- Font IDs: Select which font (ids) to override.
+- TTF/OTF path: Path to a ttf or otf font file.
+- fallback only: When checked, only unsupported characters will use the font, otherwise the current textures character will be used.
+- scale: Change the size of text in percent. 0.8 is 80%, 1.0 (default is 100%), ...
+- xPadding/yPadding: Adds empty space around a character. Useful when letters appear to close to each other. (pixel value)
+- xOffset/yOffset: Moves characters left/right or up/down. (pixel value)
+- thickness: Adds boldness to letters (pixel value)
+- shadow blur: Some fonts support text shadow. Recommended values: 1.0 - 4.0 (blur radius pixel value)
+
+General settings:
+- Letter Padding: Adds additional space between letter bounding boxes. Useful when a fonts letters overflow their bounding box (pixel value)
+- Resolution scale (MCD only): Upscales the font texture for a sharper look
+- Global kerning (FTB only): Does not affect font texture, but changes the space between letters when rendered in game.
+
+Pressing the save button (for MCD files, right of "Font debugger" tab, for FTB files "Apply new font") applies all font overrides to all open MCD and FTB files and exports them.
