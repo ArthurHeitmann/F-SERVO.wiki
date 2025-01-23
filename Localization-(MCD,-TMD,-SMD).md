@@ -152,7 +152,7 @@ Locations:
 
 ## Font generator
 
-![image](https://github.com/ArthurHeitmann/F-SERVO/assets/37270165/7bb3ffd3-1630-4657-aec8-eef5d1f3135f)
+<img width="494" alt="image" src="https://github.com/user-attachments/assets/0e618b7b-4247-438c-9160-bd6e5d614809" />
 
 Settings per font:
 - Font IDs: Select which font (ids) to override.
@@ -170,3 +170,29 @@ General settings:
 - Global kerning (FTB only): Does not affect font texture, but changes the space between letters when rendered in game.
 
 Pressing the save button (for MCD files, right of "Font debugger" tab, for FTB files "Apply new font") applies all font overrides to all open MCD and FTB files and exports them.
+
+## Batch Localization Tool
+
+![image](https://github.com/user-attachments/assets/c55d80dd-86cd-4365-9dd7-de00afe07601)
+
+Use this helper tool to edit quickly organize, edit and export all localization files.
+
+### Step 1. Extract
+
+- **Working directory:** An empty folder where all localization files will be stored
+- **Search path:** Set 1 or more search paths. This should be folders where you have extracted CPK files. It's important the the folder structure is the same as that of the original CPK files. F-SERVO will search the folders for DAT and DTT files and will put them in the working directory.
+- **Language to edit:** Select which of the ingame languages you want to edit
+- **Extracted file types:** Which file types you want to edit. By default, leave all enabled
+- **Use JSON format:** All text from all files will be saved into a single file for you to edit. By default it will be a .txt file optimized for readability. If you want to for example automata translations, you can use a JSON format instead.
+
+### Step 2. Edit localization.txt/json
+
+![image](https://github.com/user-attachments/assets/24efdd04-fb7d-4198-81fa-dae0c96cc0e8)
+
+Inside the working directory will be a file called localization.txt. Edit it with a text editor of your choice. You can only edit the lines highlighted in green.
+
+### Step 3. Repack
+
+To export your changes, switch to the Repack tab. Set the **Repack directory** to a folder where the new DAT and DTT files will be saved to. If you need additional fonts for MCD files, you can open the settings panel here.
+
+
