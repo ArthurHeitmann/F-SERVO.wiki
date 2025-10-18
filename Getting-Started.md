@@ -108,9 +108,6 @@ When opening the data/sound/WwiseSteamInfo.wai all audio files will be extracted
 #### Wwise CLI Path
 Here you should select the installation folder of Wwise 2014. This is needed for converting WAV files to WEM (the games audio format).
 
-You can download Wwise from my private [backup](https://drive.filen.io/f/0aa6aa42-2a7d-4c03-ad28-1b2798093eda#oXaVo9aWhSlvymnZ1gajwJBgACFIlOOB).  
-Alternatively, if you want to download it from the official site, go [here](https://www.audiokinetic.com/en/customers/downloads/previous/?id=2014.1.6_5318). If you don't want to create an account you can use [bugmenot](https://bugmenot.com/view/audiokinetic.com). The web installer is bugged and probably won't work. Instead download and install from the **Offline Setup for Windows** section Wwise Authoring (64-bit) and Wwise Authoring Data.  
-You might also need VC 2008 & VC 2010 Redistributable, if you don't have it installed already.  
+You can download Wwise from [here](https://github.com/ArthurHeitmann/F-SERVO/releases/tag/wwise_2014_1_6).  
 The default installation path should be `C:\Program Files (x86)\Audiokinetic\Wwise v2014.1.6 build 5318\`
 
-![image](https://user-images.githubusercontent.com/37270165/221277949-bc137e53-1ed2-4afd-bc38-7174fce464c8.png)
